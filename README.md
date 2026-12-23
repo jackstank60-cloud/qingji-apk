@@ -4,7 +4,11 @@
 
 ## 下载最新安装包
 
-前往 **[Releases 页面](https://github.com/jackstank60-cloud/qingji-apk/releases/latest)** 直接点击 `QingJi-v2.1.0-v5-debug.apk` 下载安装。
+前往 **[Releases 页面](https://github.com/jackstank60-cloud/qingji-apk/releases/latest)** 直接点击 `QingJi-v2.1.0-v6-debug.apk` 下载安装。
+
+## 主要改动（v2.1.0-v6）
+
+- **紧急修复 v5 统计界面闪退**：在 `rememberLineCartesianLayer` 调用完成后立即恢复复用的 `v44` 寄存器为 `null`，防止后续 `VerticalAxis.rememberStart` / `HorizontalAxis.rememberBottom` 误把 `CartesianLayerRangeProvider` 当作坐标轴组件而触发 `ClassCastException`。
 
 ## 主要改动（v2.1.0-v5）
 
