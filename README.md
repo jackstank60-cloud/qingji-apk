@@ -4,9 +4,11 @@
 
 ## 下载最新安装包
 
-前往 **[Releases 页面](https://github.com/jackstank60-cloud/qingji-apk/releases/latest)** 直接点击 `QingJi-v2.1.0-v4-debug.apk` 下载安装。
+前往 **[Releases 页面](https://github.com/jackstank60-cloud/qingji-apk/releases/latest)** 直接点击 `QingJi-v2.1.0-v5-debug.apk` 下载安装。
 
-## 主要改动（v2.1.0-v4）
+## 主要改动（v2.1.0-v5）
+
+- **修复支出趋势折线图预算虚线飞出图表**：为 Vico `LineCartesianLayer` 动态注入 `CartesianLayerRangeProvider`，在「累计支出」模式下将 `maxY` 自动拉高到至少 `预算 × 1.15`，确保黄色预算虚线和「预算 ¥XX」标签稳稳落在图表内部。
 
 - **账单页新增「今日支出」**：在账单顶部月度汇总卡下方新增珊瑚红圆角胶囊，实时显示当日净支出金额（`EXPENSE - REFUND`）。
 - **设置页顶部导航修复与美化**：
